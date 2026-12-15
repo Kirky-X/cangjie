@@ -55,8 +55,8 @@ def _validate_audio(audio_path: str) -> str:
 def cmd_extract_audio(args) -> int:
     import extract_audio as _extract_audio
 
-    _validate_video(args.video_path)
-    output = _extract_audio.extract_audio(args.video_path, args.audio_output)
+    video_path = _validate_video(args.video_path)
+    output = _extract_audio.extract_audio(video_path, args.audio_output)
     if args.cleanup:
         print(f"{output} (wav cleaned up via --cleanup)")
         Path(output).unlink(missing_ok=True)
@@ -68,19 +68,19 @@ def cmd_extract_audio(args) -> int:
 def cmd_transcribe_diarize(args) -> int:
     import transcribe_diarize_fw as _fw
 
-    _validate_audio(args.audio_path)
-    output = args.output or str(Path(args.audio_path).with_suffix("")) + "_diarized.txt"
+    audio_path = _validate_audio(args.audio_path)
+    output = args.output or str(Path(audio_path).with_suffix("")) + "_diarized.txt"
     language = None if args.language.lower() == "auto" else args.language
-    _fw.transcribe_with_diarization(args.audio_path, output, args.num_speakers, language)
+    _fw.transcribe_with_diarization(audio_path, output, args.num_speakers, language)
     return 0
 
 
 def cmd_transcribe_qwen(args) -> int:
     import transcribe_with_diarization as _qwen
 
-    _validate_audio(args.audio_path)
-    output = args.output or str(Path(args.audio_path).with_suffix("")) + "_transcript.txt"
-    _qwen.transcribe_audio(args.audio_path, output)
+    audio_path = _validate_audio(args.audio_path)
+    output = args.output or str(Path(audio_path).with_suffix("")) + "_transcript.txt"
+    _qwen.transcribe_audio(audio_path, output)
     return 0
 
 

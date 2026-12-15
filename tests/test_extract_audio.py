@@ -41,7 +41,7 @@ class TestExtractAudio(unittest.TestCase):
         for flag, val in (("-acodec", "pcm_s16le"), ("-ar", "16000"), ("-ac", "1")):
             self.assertIn(flag, cmd)
             self.assertEqual(cmd[cmd.index(flag) + 1], val)
-        self.assertEqual(cmd[-1], "/tmp/out.wav")
+        self.assertEqual(cmd[-1], str(Path("/tmp/out.wav").resolve()))
         self.assertIn("-y", cmd)
 
     def test_custom_output_creates_parent_dirs(self):

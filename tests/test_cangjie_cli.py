@@ -97,8 +97,22 @@ class TestMainDispatch(unittest.TestCase):
                 rc = cangjie.main(["extract-audio", f.name])
             self.assertEqual(rc, 0)
             self.assertEqual(m.call_count, 1)
-            # 校验后的路径是绝对化字符串
-            self.assertEqual(m.call_args[0][0].video_path, str(Path(f.name).resolve()))
+            # 验证由真实处理函数完成；这里只验证解析器分发原始输入。
+            self.assertEqual(m.call_args[0][0].video_path, f.name)
+
+    def test_extract_handler_uses_validated_path(self):
+        import extract_audio
+
+        with tempfile.TemporaryDirectory() as folder:
+            target = Path(folder) / "source.mp4"
+            target.touch()
+            alias = Path(folder) / "alias.mp4"
+            alias.symlink_to(target)
+            with mock.patch.object(
+                extract_audio, "extract_audio", return_value=str(Path(folder) / "source.wav")
+            ) as run:
+                self.assertEqual(cangjie.main(["extract-audio", str(alias)]), 0)
+            run.assert_called_once_with(str(target.resolve()), None)
 
 
 if __name__ == "__main__":
