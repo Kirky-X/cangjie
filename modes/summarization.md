@@ -2,6 +2,8 @@
 
 Core principle: identify user intent first, then select a template, then extract high-density information. User-specified templates always take priority; when no "brief/ultra-short" version is requested, the default output is a standard detailed version.
 
+Scope: summarize existing material, not an academic manuscript or peer review. Resolve the deliverable before matching source extensions. Use available evidence only: a DOI or a report template does not request a search, an upload or a download. If only an abstract is available, label the limits of the summary.
+
 ## Quick Start
 
 | Intent              | Example Phrasing                    | Recommended Template                           |
@@ -18,7 +20,7 @@ Core principle: identify user intent first, then select a template, then extract
 | Business plan      | "Need to write a BP"                | `product/business-plan`                        |
 | Technical design   | "Organize TRD and architecture"     | `product/trd`                                  |
 | Competitive analysis | "Do competitive analysis report"  | `product/competitive-analysis`                 |
-| Literature review  | "Write literature review with evaluation framework" | `product/literature-review`        |
+| Product evidence review | "Compare these supplied studies for product selection" | `product/literature-review`        |
 | Formal meeting minutes | "Formal minutes with ACTION numbers" | `product/meeting-minutes-detailed`           |
 
 ## Workflow

@@ -166,7 +166,7 @@ selection_rules:
     template: product/knowledge-base
   - condition: "正式归档纪要（含 ACTION 编号）"
     template: product/meeting-minutes-detailed
-  - condition: "文献综述报告（含 PRISMA）"
+  - condition: "基于现有材料的产品选型综述报告"
     template: product/literature-review
   - condition: "不确定子层"
     template: product/prd

@@ -38,7 +38,7 @@ selection_rules:
     template: analysis/experimental-paper-summary
   - condition: "系统架构/吞吐延迟"
     template: analysis/systems-paper-summary
-  - condition: "文献综述/taxonomy"
+  - condition: "总结已有综述论文的分类框架/taxonomy"
     template: analysis/survey-paper-summary
   - condition: "重点是做选择"
     template: analysis/decision-memo

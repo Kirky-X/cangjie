@@ -1102,7 +1102,7 @@ templates:
     name: 文献综述报告
     required_sections:
       - 综述背景
-      - 检索策略（PRISMA）
+      - 材料范围与检索证据（PRISMA 仅系统综述适用）
       - 评判框架
       - 主题归纳
       - 场景化推荐
@@ -1110,8 +1110,8 @@ templates:
       - 参考文献
     optional_sections: []
     detection_signals:
-      - 文献综述
-      - PRISMA
-      - 评判框架
+      - 产品选型综述报告
+      - 现有文献选型对比
+      - 文献综述报告
     fallback: product/prd
     template_path: ../templates/Template-Literature-Review.md

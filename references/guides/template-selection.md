@@ -20,7 +20,7 @@
 - 如果目标是“写产品文档”或“做商业计划”，选 `product/*`
 - 如果目标是“写技术方案”或“设计架构”，选 `product/trd` 或 `product/architecture`
 - 如果目标是“正式归档的详细会议纪要”（含 ACTION 编号、Parking Lot），选 `product/meeting-minutes-detailed`
-- 如果目标是“建立评判框架的文献综述”（含 PRISMA、场景化推荐），选 `product/literature-review`
+- 如果目标是给产品组选型，依据已有材料建立评判框架、做场景化推荐，选 `product/literature-review`
 
 ## 常见歧义
 
@@ -111,7 +111,8 @@
 
 ### 文献综述报告 vs 综述论文总结
 
-- 需要建立评判框架、含 PRISMA 流程、场景化推荐：`product/literature-review`
+- 为产品组选型、比较现有材料：`product/literature-review`。只记录实际提供的检索与筛选证据，不能把模板中的 PRISMA 数据库、数量或流程当事实；没有系统检索记录时注明限制。
+- 目标为论文综述章节、综述论文写作或同行评审：交给 `liuxiang`，不套产品模板。
 - 总结单篇综述论文的分类框架：`analysis/survey-paper-summary`
 
 ## 向用户确认时建议说明

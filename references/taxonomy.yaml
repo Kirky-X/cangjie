@@ -153,8 +153,8 @@ goals:
       - "定理/证明/公式推导 → analysis/theoretical-paper-summary"
       - "数据集/指标/实验对比 → analysis/experimental-paper-summary"
       - "系统架构/吞吐延迟 → analysis/systems-paper-summary"
-      - "文献综述/taxonomy → analysis/survey-paper-summary"
-      - "建立评判框架的文献综述报告 → product/literature-review"
+      - "总结已有综述论文的分类框架/taxonomy → analysis/survey-paper-summary"
+      - "基于现有材料的产品选型综述报告 → product/literature-review"
 
   product_documentation:
     description: 产品文档、商业计划、技术设计
@@ -178,7 +178,8 @@ goals:
       - 市场调研
       - 市场需求
       - 竞品分析
-      - 文献综述
+      - 产品选型综述报告
+      - 文献综述报告
       - 发布计划
       - 测试报告
       - 灰度方案

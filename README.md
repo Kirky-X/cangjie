@@ -13,7 +13,7 @@
 
 | 模式 | 功能 | 模式文件 |
 | ---- | ---- | -------- |
-| 1 · 内容总结（默认） | 文本/音频/视频/转录稿/论文 → 结构化笔记或 PRD/TRD/BP/竞品分析/文献综述等产品文档 | [modes/summarization.md](modes/summarization.md) |
+| 1 · 内容总结（默认） | 文本/音频/视频/转录稿/论文 → 结构化笔记或 PRD/TRD/BP/竞品分析/基于现有文献的选型报告等产品文档 | [modes/summarization.md](modes/summarization.md) |
 | 2 · 视频脚本 | 文章/想法 → 逐镜头分镜脚本（LTX-2 文生视频提示词规范） | [modes/video-script.md](modes/video-script.md) |
 | 3 · 去 AI 痕迹 | 去除文本 AI 写作痕迹 | [modes/humanization.md](modes/humanization.md) |
 | 4 · 画图 | `.excalidraw` JSON 图表（流程/架构/概念），渲染为 PNG | [modes/diagram.md](modes/diagram.md) |

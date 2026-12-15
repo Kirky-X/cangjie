@@ -13,7 +13,7 @@ English | [中文](README.md)
 
 | Mode | Function | Mode file |
 | ---- | ---- | -------- |
-| 1 · Content Summarization (default) | Text/audio/video/transcripts/papers → structured notes or product docs such as PRD/TRD/BP/competitive analysis/literature review | [modes/summarization.md](modes/summarization.md) |
+| 1 · Content Summarization (default) | Text/audio/video/transcripts/papers → structured notes or product docs such as PRD/TRD/BP/competitive analysis/product evidence reports based on supplied literature | [modes/summarization.md](modes/summarization.md) |
 | 2 · Video Script | Articles/ideas → shot-by-shot storyboard scripts (LTX-2 text-to-video prompt spec) | [modes/video-script.md](modes/video-script.md) |
 | 3 · AI-Trace Removal | Removes AI writing traces from text | [modes/humanization.md](modes/humanization.md) |
 | 4 · Diagram | `.excalidraw` JSON diagrams (flow/architecture/concept), rendered to PNG | [modes/diagram.md](modes/diagram.md) |
