@@ -1,7 +1,7 @@
 ---
 name: cangjie
 description: "内容转化与精炼：将已有文本、音视频、转录稿或论文整理为笔记、会议纪要、产品文档（PRD/BP/TRD）或选型综述报告；编写文字分镜、润色去 AI 味、创建 Excalidraw 图表。仅忠实转录文档或修复 Markdown 格式→lizhu；论文检索、下载、论文综述章节或同行评审→liuxiang；实际生图或生成视频→wudaozi；决策方法→kueiku；飞书文档操作→lark；产品 UI 设计→maliang。"
-version: "0.3.6"
+version: "0.3.7"
 source: local-skill
 triggers:
   # 模式 1：内容总结（不含工具名——转录/ASR 属实现细节，经 description 路由即可）
@@ -57,7 +57,7 @@ requires:
   pip: [faster-whisper, qwen-asr, librosa, numpy, torch]
 license: MIT
 metadata:
-  version: "0.3.6"
+  version: "0.3.7"
   author: "Kirky-X"
   repo: "https://github.com/Kirky-X/cangjie"
   tags: "总结, 会议纪要, 论文总结, PRD, BP, TRD"
